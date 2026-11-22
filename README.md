@@ -1,16 +1,33 @@
-# React + Vite
+# Ecommerce Website — Micro Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small college micro-project shop built with Vite and React. It is a front-end only demo: products are hardcoded in the code, and there is no backend, login or payment flow.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Product listing with three products:
+  - Headphones — ₹2,499
+  - Smart watch — ₹3,499
+  - Gaming mouse — ₹1,299
+- Add items to the cart and remove them
+- Page navigation with React Router
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Vite, React 19
+- Bootstrap
+- React Router
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Prerequisites: Node.js and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the local address Vite prints (usually http://localhost:5173).
+
+## Notes
+
+- No backend, no authentication and no payments — the cart is purely a front-end exercise, which is intentional for a micro project.
